@@ -71,10 +71,13 @@ RSpec.describe "MCP resources end-to-end" do
       expect(resp[:result]).to be_nil
     end
 
-    it "reports a missing uri param the same way" do
+    # Newer mcp versions reject a missing uri before the read handler runs, with their own message.
+    it "reports a missing uri param as invalid params" do
       req = { jsonrpc: "2.0", id: 1, method: "resources/read", params: {} }
+      resp = server.handle(req)
 
-      expect(server.handle(req)[:error][:data]).to include("Resource not found:")
+      expect(resp[:error][:code]).to eq(-32602)
+      expect(resp[:error][:data]).to match(/Resource not found:|Missing or invalid uri/)
     end
   end
 
