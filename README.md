@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/rails-hyperdrive/rails-hyperdrive/main/docs/logo-wide.png" alt="" width="480">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rails-hyperdrive/rails-hyperdrive/main/docs/logo-dark.svg">
+    <img src="https://raw.githubusercontent.com/rails-hyperdrive/rails-hyperdrive/main/docs/logo-light.svg" alt="Rails Hyperdrive" width="480">
+  </picture>
 </p>
 
 # Rails Hyperdrive
