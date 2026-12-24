@@ -1,17 +1,19 @@
-<p align="center">
+<h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rails-hyperdrive/rails-hyperdrive/main/docs/logo-dark.svg">
     <img src="https://raw.githubusercontent.com/rails-hyperdrive/rails-hyperdrive/main/docs/logo-light.svg" alt="Rails Hyperdrive" width="480">
   </picture>
+</h1>
+
+<p align="center">
+  <b>Live introspection and stack-matched knowledge for AI coding agents, straight from your Rails app.</b>
 </p>
 
-# Rails Hyperdrive
-
-**Live introspection and stack-matched knowledge for AI coding agents, straight from your Rails app.**
-
-[![Gem Version](https://img.shields.io/gem/v/rails-hyperdrive)](https://rubygems.org/gems/rails-hyperdrive)
-[![CI](https://github.com/rails-hyperdrive/rails-hyperdrive/actions/workflows/ci.yml/badge.svg)](https://github.com/rails-hyperdrive/rails-hyperdrive/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.txt)
+<p align="center">
+  <a href="https://rubygems.org/gems/rails-hyperdrive"><img src="https://img.shields.io/gem/v/rails-hyperdrive" alt="Gem Version"></a>
+  <a href="https://github.com/rails-hyperdrive/rails-hyperdrive/actions/workflows/ci.yml"><img src="https://github.com/rails-hyperdrive/rails-hyperdrive/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
+</p>
 
 Rails Hyperdrive is a development-only Rails engine for working on Rails apps with AI coding agents. It gives the agent two things it can't get from source alone: live answers from the booted app, and guidance specific to the gems and versions in the bundle.
 
