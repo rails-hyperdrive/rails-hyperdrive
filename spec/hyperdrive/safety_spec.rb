@@ -86,4 +86,17 @@ RSpec.describe Rails::Hyperdrive::Safety::RackMiddleware do
       "error" => "forbidden", "reason" => "hyperdrive is dev-only (Rails.env=staging)"
     )
   end
+
+  it "inspects without the wrapped app, so `rails routes` stays readable" do
+    require "action_dispatch"
+    require "action_dispatch/routing/inspector"
+    routes = ActionDispatch::Routing::RouteSet.new
+    middleware = mw
+    routes.draw { mount middleware => "/mcp", as: :mcp }
+
+    output = ActionDispatch::Routing::RoutesInspector.new(routes.routes)
+      .format(ActionDispatch::Routing::ConsoleFormatter::Sheet.new)
+
+    expect(output).to match(%r{mcp\s+/mcp\s+#<Rails::Hyperdrive::Safety::RackMiddleware>$})
+  end
 end
