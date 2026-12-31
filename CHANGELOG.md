@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- **`rails routes` lists the MCP endpoint on one readable line.** It used to print
+  the inspected middleware together with the whole MCP server behind it.
+
 ## [0.10.1] - 2026-09-18
 
 ### Fixed

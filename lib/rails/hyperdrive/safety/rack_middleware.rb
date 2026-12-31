@@ -27,6 +27,12 @@ module Rails
           @app.call(env)
         end
 
+        # `rails routes` prints this for the mounted app. The default would dump
+        # the whole MCP server.
+        def inspect
+          "#<#{self.class.name}>"
+        end
+
         private
 
         def dev?
